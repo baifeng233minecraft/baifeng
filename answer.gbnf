@@ -1,0 +1,4 @@
+root ::= "{\"reply\":\"" char+ "\"" (",\"action\":\"" (direct "\"" | search "\",\"query\":\"" char+ "\""))? "}"
+char ::= [^"\\\x00-\x1F] | "\\" ["\\nrt/]
+direct ::= "home" | "openSettings" | "appearance" | "aiSettings" | "java" | "updates" | "otherSettings" | "account" | "versions" | "versionSettings" | "instanceSetup" | "graphics" | "mods" | "resourcePacks" | "shaderPacks" | "dataPacks" | "worlds" | "export" | "downloads" | "servers" | "downloadCenter" | "toolbox" | "feedback" | "featureRequests" | "help" | "laboratory" | "launchGame" | "stopGame" | "refresh" | "checkUpdates"
+search ::= "searchMods" | "searchModpacks" | "searchDataPacks" | "searchResourcePacks" | "searchShaderPacks"

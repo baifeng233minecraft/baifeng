@@ -1,0 +1,8 @@
+baifeng 1.5B · v0.1.0
+Copyright 2026 baifeng233minecraft
+Original synthetic dialog examples and trained adapter for BCL.
+Derived from Qwen2.5-1.5B-Instruct (Qwen Team, Apache License 2.0).
+Training: mlx-community/Qwen2.5-1.5B-Instruct-4bit @ 8b403126fc14f14cfc99bb4cfa72ecbc129ea677
+Runtime: Qwen/Qwen2.5-1.5B-Instruct-GGUF @ 91cad51170dc346986eccefdc2dd33a9da36ead9
+The base weights have not been changed in place. The LoRA adapter changes inference.
+No affiliation with Qwen, Mojang, or Microsoft.
